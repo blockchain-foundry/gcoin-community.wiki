@@ -58,3 +58,5 @@ It would return the fixed key, which is using for authentication.
 
 ## Getting the test license
 To get the license or become an Alliance, please contact `flew80530@gmail.com`.
+
+More information about License, please see [License](https://github.com/OpenNetworking/gcoin-community/wiki/License).
