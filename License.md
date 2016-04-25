@@ -1,4 +1,4 @@
-# License
+
 To get the license in the test blockchain, please contact flew80530@gmail.com.
 ## Sending license 
 This function is only for Alliance, the article will be updated in the near future.
