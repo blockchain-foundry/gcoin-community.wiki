@@ -7,8 +7,9 @@ Post questions and get advice from other people using GCoin.
 https://groups.google.com/forum/#!forum/gcoins
 
 ## Get Started 
+OS: Ubuntu14.04
     cd ~
-    git clone git clone https://github.com/OpenNetworking/gcoin-community.git
+    git clone https://github.com/OpenNetworking/gcoin-community.git
     cd ~/gcoin-community 
 
 ## Build the GCoin
@@ -16,7 +17,7 @@ https://groups.google.com/forum/#!forum/gcoins
     sudo apt-get install build-essential autoconf libboost-all-dev libssl-dev libprotobuf-dev\
 	 	         protobuf-compiler libtool autoconf automake \
 	 	         autotools-dev m4 libdb++-dev pkg-config bsdmainutils
-    ./autogen --without-gui --without--miniupnpc 
+    ./autogen.sh --without-gui --without--miniupnpc 
     ./make 
 Since GCoin is still in test. There would be more convenient to turn off the GUI/minupnpc. We'll fix it in the future. 
 
