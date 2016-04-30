@@ -8,6 +8,7 @@ https://groups.google.com/forum/#!forum/gcoins
 
 ## Get Started 
 OS: Ubuntu14.04
+
     cd ~
     git clone https://github.com/OpenNetworking/gcoin-community.git
     cd ~/gcoin-community 
