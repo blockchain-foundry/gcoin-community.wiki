@@ -32,29 +32,29 @@ Place a configure file in `~/.bitcoin/bitcoin.conf` with the following contents 
 
 Now, run the demand!
 
-    ./src/bitcoind -gcoin -daemon
+    ./src/gcoind -daemon
 
 It would automatically synchronize the Gcoin test net blockchain.
 You should be able to use the RPC after runs the daemon. Here's a quick way to test: 
 
-    ./src/bitcoin-cli -gcoin getinfo 
+    ./src/gcoin-cli getinfo 
 
 ## Get your own addresses.
 First refill the keypool.  
 
-    ./src/bitcoin-cli -gcoin keypoolrefill 100
+    ./src/gcoin-cli keypoolrefill 100
 
 It would refill your keypool with 100 new keys derived from your key seed. 
 
 Then get the address.
 
-    ./src/bitcoin-cli -gcoin getnewaddress
+    ./src/gcoin-cli getnewaddress
 
 It would return a new address until your key pool is empty.
  
 There is a fixed key in each wallet,
 
-    ./src/bitcoin-cli -gcoin getfixedaddress 
+    ./src/gcoin-cli getfixedaddress 
 
 It would return the fixed key, which is using for authentication. 
 
