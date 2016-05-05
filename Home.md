@@ -6,20 +6,26 @@ Post questions and get advice from other people using GCoin.
 
 https://groups.google.com/forum/#!forum/gcoins
 
-## Get Started 
-OS: Ubuntu14.04
+## Installing the Dependencies 
+
+For Ubuntu 14.04:
+
+    sudo apt-get install build-essential autoconf libboost-all-dev libssl-dev libprotobuf-dev\
+	 	         protobuf-compiler libtool autoconf automake \
+	 	         autotools-dev m4 libdb++-dev pkg-config bsdmainutils git
+
+For CentOS 7.1:
+
+    sudo yum groupinstall "Development Tools"
+    sudo yum install m4 openssl-devel db4-devel libdb-cxx-devel boost-devel protobuf-devel git
+
+## Build the GCoin
 
     cd ~
     git clone https://github.com/OpenNetworking/gcoin-community.git
     cd ~/gcoin-community 
-
-## Build the GCoin
-
-    sudo apt-get install build-essential autoconf libboost-all-dev libssl-dev libprotobuf-dev\
-	 	         protobuf-compiler libtool autoconf automake \
-	 	         autotools-dev m4 libdb++-dev pkg-config bsdmainutils
     ./autogen.sh --without-gui --without--miniupnpc 
-    ./make 
+    make 
 Since GCoin is still in test. There would be more convenient to turn off the GUI/minupnpc. We'll fix it in the future. 
 
 ## Running 
