@@ -24,7 +24,7 @@ For CentOS 7.1:
     cd ~
     git clone https://github.com/OpenNetworking/gcoin-community.git
     cd ~/gcoin-community 
-    ./autogen.sh --without-gui --without--miniupnpc 
+    ./autogen.sh --without-gui --without-miniupnpc 
     make 
 Since GCoin is still in test. There would be more convenient to turn off the GUI/minupnpc. We'll fix it in the future. 
 
