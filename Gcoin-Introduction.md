@@ -5,3 +5,6 @@
 
 ***
 ![Token Ledger](https://drive.google.com/uc?export=view&id=0By_6NxCHLwQNSTNiSnFScl9oOHM)
+
+***
+`Version 1.0 Created by Reki`
