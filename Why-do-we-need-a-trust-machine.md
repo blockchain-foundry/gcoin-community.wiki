@@ -3,11 +3,11 @@
 
 ***
 
-We develop some services/systems/applications and always need they work correctly.
+You develop some services/systems/applications and always need they work correctly.
 
 ***
 
-If your application require some input data which are not administered by us...
+If your application require some input data which are not administered by yours...
 
 Why do you trust these (external) data ?
 
