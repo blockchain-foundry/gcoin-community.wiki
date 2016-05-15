@@ -25,7 +25,7 @@ An easy way:
 * Annex it (lol) => Only one platform => Centralize all data.
 
 But, data are valuable/expensive, it is hark/impossible to be centralized...
-* Make a contract (give wrong data will be punished)
+* Sign a agreement (give wrong data will be punished)
 * Sign the data (non-repudiation)
 * Sync. the data and audit the data (let your system useful)
 
