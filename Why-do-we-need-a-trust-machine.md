@@ -25,11 +25,11 @@ An easy way:
 * Annex it (lol) => Only one platform => Centralize all data.
 
 But, data are valuable/expensive, it is hark/impossible to be centralized...
-* Sign a agreement (give wrong data will be punished)
+* Sign an agreement (give wrong data will be punished)
 * Sign the data (non-repudiation)
-* Sync. the data and audit the data (let your system useful)
+* Sync. the data and audit the data (let your application useful)
 
-* Find 3rd party to help everyone => Centralize all the things.
+* Let 3rd party to help everyone => Centralize all the things.
 
 ***
 
