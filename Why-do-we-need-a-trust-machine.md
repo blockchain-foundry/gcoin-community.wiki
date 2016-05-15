@@ -3,7 +3,7 @@
 
 ***
 
-You develop some services/systems/applications and always need they work correctly.
+You develop some services/systems/applications and always need they work "correctly".
 
 ***
 
@@ -17,9 +17,9 @@ Sometimes, since the data owner are "Trusted by you", or the wrong data is not a
 
 If your application GET some data from unfamiliar API platforms, and the wrong data will cause terrible (balabala).
 
-Ummm, Why do you need these strange data ? (lol)(skip it)
+Ummm, Why do you need these strange data ? (lol) (skip it~)
 
-How to Trust ?
+How to Trust ? (and vice versa)
 
 An easy way: 
 * Annex it (lol) => Only one platform => Centralize all data.
