@@ -27,7 +27,7 @@ An easy way:
 But, data are valuable/expensive, it is hark/impossible to be centralized...
 * Make a contract (give wrong data will be punished)
 * Sign the data (non-repudiation)
-* Sync. the data (let your system useful)
+* Sync. the data and audit the data (let your system useful)
 
 * Find 3rd party to help everyone => Centralize all the things.
 
@@ -35,7 +35,7 @@ But, data are valuable/expensive, it is hark/impossible to be centralized...
 
 What is the Cost ?
 
-Punishment, Time, Human work...(balabala).
+Punishment, Audit, Time, Human work...(balabala).
 
 The 3rd party will/can create the policy, require fee, increase the latency, (balabala).
 
