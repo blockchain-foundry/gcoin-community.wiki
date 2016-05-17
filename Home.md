@@ -14,7 +14,7 @@ For Ubuntu 14.04:
 	 	         protobuf-compiler libtool autoconf automake \
 	 	         autotools-dev m4 libdb++-dev pkg-config bsdmainutils git
 
-For CentOS 7.1:
+For Fedora 21 or later:
 
     sudo yum groupinstall "Development Tools"
     sudo yum install m4 openssl-devel db4-devel libdb-cxx-devel boost-devel protobuf-devel git
