@@ -30,7 +30,7 @@ How to Trust ? (and vice versa)
 An easy way: 
 * Annex it => Only one platform => Centralize all data.
 
-But, data are valuable/expensive, it is hark/impossible to be centralized...
+But, data are valuable/expensive, it is hard/impossible to be centralized...
 * Sign an agreement (buy the data, and deal wrong data will be punished)
 * Sign the data (non-repudiation)
 * Sync. and audit the data (much cost, more useful)
