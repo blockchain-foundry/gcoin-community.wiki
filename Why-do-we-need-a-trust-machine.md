@@ -23,7 +23,7 @@ If your application GET some data from unfamiliar API platforms, and the wrong d
 
 Ummm, Why do you need these strange data ?
 
-Manybe you must use these data, and someone monopolizes these data.
+Maybe you must use these data, and someone monopolizes these data.
 
 How to Trust ? (and vice versa)
 
