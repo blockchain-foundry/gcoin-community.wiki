@@ -13,7 +13,7 @@ If your application require some input data which are not administered by you...
 
 Why do you trust these (external) data ?
 
-Sometimes, since the data owner are "Trusted by you", or the wrong data is not a matter.
+Sometimes, since the data owners are "Trusted by you", or the wrong data is not a matter.
 
 It is a (close) collaboration.
 
