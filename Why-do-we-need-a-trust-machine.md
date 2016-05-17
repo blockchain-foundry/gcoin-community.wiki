@@ -71,7 +71,7 @@ It can protect the rights, interests and security of data owner.
 
 We need a architecture.
 
-It supports run-time scalability and does not affects existed everythings. (after a peg)
+It supports run-time scalability and does not affects existed everything. (after a peg)
 
 ***
 
