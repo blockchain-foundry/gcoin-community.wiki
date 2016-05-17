@@ -5,6 +5,8 @@
 
 You develop some services/systems/applications and always need they work "correctly".
 
+i.e. Output the correct results.
+
 ***
 
 If your application require some input data which are not administered by you...
@@ -13,21 +15,25 @@ Why do you trust these (external) data ?
 
 Sometimes, since the data owner are "Trusted by you", or the wrong data is not a matter.
 
+It is a (close) collaboration.
+
 ***
 
 If your application GET some data from unfamiliar API platforms, and the wrong data will cause terrible (balabala).
 
-Ummm, Why do you need these strange data ? (lol) (skip it~)
+Ummm, Why do you need these strange data ?
+
+Manybe you must use these data, and someone monopolizes these data.
 
 How to Trust ? (and vice versa)
 
 An easy way: 
-* Annex it (lol) => Only one platform => Centralize all data.
+* Annex it => Only one platform => Centralize all data.
 
 But, data are valuable/expensive, it is hark/impossible to be centralized...
-* Sign an agreement (give wrong data will be punished)
+* Sign an agreement (buy the data, and deal wrong data will be punished)
 * Sign the data (non-repudiation)
-* Sync. the data and audit the data (let your application useful)
+* Sync. and audit the data (much cost, more useful)
 
 * Let 3rd party to help everyone => Centralize all the things.
 
@@ -41,11 +47,11 @@ The 3rd party will/can create the policy, require fee, increase the latency, (ba
 
 ***
 
-What is the state ?
+What is the State ?
 
 I own a data. => A single state.
 
-The data can be transferred from anyone to anyone. => A series of state.
+The data was transferred from anyone to anyone. => A series of state.
 
 How to get the newest state ? e.g. The data current owner.
 
@@ -57,14 +63,18 @@ We need a way.
 
 It can reduse the cost.
 
-It can help the application GET the correct data state easily, and working correctly.
+It can help the application GET the correct/newest data state easily, and keep working correctly.
 
 We need a protocol.
 
-It can protect the rights and interests of data owner.
+It can protect the rights, interests and security of data owner.
 
-It can build a trust layer which is under various data layers.
+We need a architecture.
+
+It supports run-time scalability and does not affects existed everythings. (after a peg)
 
 ***
 
-Blockchain should be the solution.
+Blockchain can be the solution.
+
+It is a trust meta-layer which is under various data layers.
