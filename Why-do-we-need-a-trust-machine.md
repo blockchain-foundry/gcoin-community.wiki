@@ -55,7 +55,7 @@ The data was transferred from anyone to anyone. => A series of state.
 
 How to get the newest state ? e.g. The data current owner.
 
-Furthermore, How to get the newest state of all data ??
+Furthermore, How to get the newest states of all data ??
 
 ***
 
@@ -71,7 +71,7 @@ It can protect the rights, interests and security of data owner.
 
 We need a architecture.
 
-It supports run-time scalability and does not affects existed everything. (after a peg)
+It supports run-time scalability and does not affect existed everything. (may need a peg)
 
 ***
 
