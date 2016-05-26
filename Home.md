@@ -1,4 +1,4 @@
-# Welcome to the GCoin-community wiki!
+# Welcome to the Gcoin-community wiki!
 ## Get help 
 
 
