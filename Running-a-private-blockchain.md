@@ -1,0 +1,39 @@
+## Running a private blockchain  
+<hr>
+
+Remove `addnode=140.112.29.201:12321` in `~/.bitcoin/bitcoin.conf` .
+Then move to `~/.bitcoin/gcoin` directory and remove `block` directory and all `dat` file except `wallet.dat`.
+Finally, execute gcoin daemon again.
+`./gcoind -daemon -zapwallettxes=2`
+
+After you start a private chain, use `./gcoin-cli setgenerate true` so mining can begin. And `mint 1 0` to mine the first block.
+## Getting a License  
+<hr>
+
+In order to issue your own token, one must first get a license.  Only alliance can issue a license, so if you are joining other Gcoin networks, you should ask alliances for help. Or if you are running a testnet, then for sure you are an alliance.
+Once you are an alliance, here are the steps to issue a license.
+First, `mint 1 0`. (color 0 is saved for administrative use among alliance)
+Second, create a license info via [License Encoder](https://willliw.github.io/gcoin-encoder/) , it will encode the license info into a hexmial value, assuming to be *hexValue*.
+Finally, send the license to receiver. `sendlicensetoaddress one's_address colorID_of_license hexValue`. It will look something like
+```
+sendlicensetoaddress 16tKEmMzBejBKeEixC4zWCdXnzoWxWVZnG 3333 721101000477
+696c6c047465737422314b5534337a3464454375644b546e4742705566714737454669736
+971394544426f0100000000000000000000000022314b5534337a3464454375644b546e47
+42705566714737454669736971394544426f0000000000000000000000000009687970657
+26c696e6b0000000000000000000000000000000000000000000000000000000000000000
+```
+
+Note that colorID_of_license is alliance's choice, it is irrelevant of the license_info.
+You can view a license by `getlicenseinfo colorID_of_license` or `getlicenselist` to see all license you own.
+
+## Alliance  
+<hr>
+
+There's two job of an alliance:
+
+ 1. Issue licenses
+ 2. Mining and maintaining the blockchain
+
+The node who mine the first block will be the first member of alliance, then existing alliances can vote to elect new alliances.
+`getmemberlist` to view alliances in the network
+`sendvoteto` to vote a new alliance. Remember to first mint a color 0 coin as a token to vote, It will take more than 50% of the alliances' approval to elect a new alliance. Note that the address you send to must be a fixed address.
