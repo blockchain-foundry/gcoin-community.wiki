@@ -13,29 +13,30 @@ If your application require some input data which are not administered by you...
 
 Why do you trust these (external) data ?
 
-Sometimes, since the data owners are "Trusted by you", or the wrong data is not a matter.
+Sometimes, since the original data owners are "Trusted by you", or the wrong data is not a matter.
 
-It is a (close) collaboration.
+It was a (Human) collaboration.
 
 ***
 
 If your application GET some data from unfamiliar API platforms, and the wrong data will cause terrible (balabala).
 
-Ummm, Why do you need these strange data ?
+Maybe you must use it, or someone monopolizes it.
 
-Maybe you must use these data, and someone monopolizes these data.
-
-How to Trust ? (and vice versa)
+How to Trust ? How to collaborate with other systems ?
 
 An easy way: 
-* Annex it => Only one platform => Centralize all data.
+* Annex it. => Build one platform. => Centralize all data.
 
 But, data are valuable/expensive, it is hard/impossible to be centralized...
-* Sign an agreement (buy the data, and deal wrong data will be punished)
-* Sign the data (non-repudiation)
-* Sync. and audit the data (much cost, more useful)
+* Attach a signature. (non-repudiation)
+* Sign an agreement. (buy the data, and deal wrong data will be punished)
+* Sync. and periodically audit the data. (more cost)
 
-* Let 3rd party to help everyone => Centralize all the things.
+The popular way: 
+* Let nonprofit 3rd party to help everyone. => Centralize all.
+
+You (will) trust a data (content), since someone is responsible for it.
 
 ***
 
@@ -49,13 +50,15 @@ The 3rd party will/can create the policy, require fee, increase the latency, (ba
 
 What is the State ?
 
-I own a data. => A single state.
+e.g. The Data ownership.
+
+I own a data. => It is a single state.
 
 The data was transferred from anyone to anyone. => A series of state.
 
-How to get the newest state ? e.g. The data current owner.
+How to get the newest state ? i.e. Who is the data current owner ?
 
-Furthermore, How to get the newest states of all data ??
+Furthermore, How to get the newest states of all data ?
 
 ***
 
@@ -71,10 +74,10 @@ It can protect the rights, interests and security of data owner.
 
 We need a architecture.
 
-It supports run-time scalability and does not affect existed everything. (may need a peg)
+It provides scalability and does not affect existed everything. (data-driven collaboration)
 
 ***
 
-Blockchain can be the solution.
+Blockchain can be a solution.
 
 It is a trust meta-layer which is under various data layers.
