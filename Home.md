@@ -23,16 +23,18 @@ For Fedora 21 or later:
 
     cd ~
     git clone https://github.com/OpenNetworking/gcoin-community.git
-    cd ~/gcoin-community 
-    ./autogen.sh --without-gui --without-miniupnpc 
+    cd ~/gcoin-community
+    ./autogen.sh --without-gui --without-miniupnpc
+    ./configure
     make 
 Since GCoin is still in test. There would be more convenient to turn off the GUI/minupnpc. We'll fix it in the future. 
 
 ## Running 
 
-Place a configure file in `~/.bitcoin/bitcoin.conf` with the following contents (you don't need to modify anything)
+Place a configure file in `~/.gcoin/gcoin.conf` with the following contents (you don't need to modify anything)
     
     addnode=140.112.29.201:12321
+    addnode=172.31.27.61
     rpcuser=username
     rpcpassword=password
 
