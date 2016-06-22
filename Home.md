@@ -2,7 +2,7 @@
 ## Get help 
 
 
-Post questions and get advice from other people using GCoin.
+Post questions and get advice from other people using Gcoin.
 
 https://groups.google.com/forum/#!forum/gcoins
 
@@ -19,7 +19,7 @@ For Fedora 21 or later:
     sudo yum groupinstall "Development Tools"
     sudo yum install m4 openssl-devel db4-devel libdb-cxx-devel boost-devel protobuf-devel git
 
-## Build the GCoin
+## Build the Gcoin
 
     cd ~
     git clone https://github.com/OpenNetworking/gcoin-community.git
@@ -27,7 +27,7 @@ For Fedora 21 or later:
     ./autogen.sh --without-gui --without-miniupnpc
     ./configure
     make 
-Since GCoin is still in test. There would be more convenient to turn off the GUI/minupnpc. We'll fix it in the future. 
+Since Gcoin is still in test. There would be more convenient to turn off the GUI/minupnpc. We'll fix it in the future. 
 
 ## Running 
 
@@ -68,5 +68,8 @@ It would return the fixed key, which is using for authentication.
 
 ## Getting the test license
 To get the license or become an Alliance, please contact `flew80530@gmail.com`.
+
+Post questions and get advice from other people using Gcoin.
+https://groups.google.com/forum/#!forum/gcoins
 
 More information about License, please see [License](https://github.com/OpenNetworking/gcoin-community/wiki/License).
