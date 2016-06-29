@@ -34,7 +34,7 @@ Since Gcoin is still in test. There would be more convenient to turn off the GUI
 Place a configure file in `~/.gcoin/gcoin.conf` with the following contents (you don't need to modify anything)
     
     addnode=140.112.29.201:12321
-    addnode=172.31.27.61
+    addnode=54.254.159.145
     rpcuser=username
     rpcpassword=password
 
