@@ -125,5 +125,7 @@ A full node is a participant in the Gcoin network that makes a full replicate of
 
 Table 1. Functionality comparison of different roles in the Gcoin network
 
+https://gyazo.com/1674f372c27774495b338d0fc5f2a69c
+
 =Conclusion=
 In the long run, we believe that decentralized ledger technology will become the industry standard for a robust trading infrastructure. Cryptocurrencies like Bitcoin and other Altcoins are inspiring innovation, and current technology may well be displaced by more advanced technology, as happened when MySpace was overtaken by Facebook’s growing momentum. By integrating value-based currencies into the Gcoin network and improving the blockchain to better suit the real needs of business, we believe that Gcoin represents the next generation distributed smart property platform that will support a wide range of applications in financial markets and the e-commerce industry, whilst working within a decentralized structure. 
