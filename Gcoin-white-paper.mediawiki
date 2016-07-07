@@ -87,7 +87,7 @@ Block is only created when there is a transaction.  No block is created when the
 
 ==Multi-tier multi-centered:== There is an alliance with one or multiple members on a Gcoin network.  Alliance is responsible for mining and creating blocks.  Alliance member has the power to license issuers.  Issuers have the power to issue colored coins.  Each alliance member can license one or more issuers.  Users can use one or more currencies.  The currencies are tradable on the platform.
 
-==Multicurrency:== Gcoin is a multicurrency system.  Bitcoin is a single currency system.  Multiple currency can coexist on Gcoin network.  Minting cap for a single currency is 10 to the power of 10 (1010).  The issuer may optionally creates minting schedule for its currency.
+==Multicurrency:== Gcoin is a multicurrency system.  Bitcoin is a single currency system.  Multiple currency can coexist on Gcoin network.  Minting cap for a single currency is 10 to the power of 10 (10^10).  The issuer may optionally creates minting schedule for its currency.
 
 ==Smart Contract:== Gcoin provides smart contract capability that is optionally extensible for the customer need.  Just like Bitcoin, a simple stack-based script is provided in Gcoin transactions.  Unlike Bitcoin, customers have the possibility of accepting more flexible scripts.  Bitcoin also provides scripting capability within its network.  However, it is difficult to make any modifications to Bitcoin protocol.  Most Bitcoin miners will accept only standard transactions.  Gcoin allows more flexibility for its customers.
 
