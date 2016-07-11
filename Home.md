@@ -8,42 +8,40 @@ https://groups.google.com/forum/#!forum/gcoins
 
 ## Installing the Dependencies 
 
-For Ubuntu 14.04:
+For Ubuntu 16.04:
 
-    sudo apt-get install build-essential autoconf libboost-all-dev libssl-dev libprotobuf-dev\
-	 	         protobuf-compiler libtool autoconf automake \
-	 	         autotools-dev m4 libdb++-dev pkg-config bsdmainutils git
+    sudo apt install build-essential autoconf automake libtool pkg-config git \
+                     libboost-all-dev libdb++-dev libssl-dev bsdmainutils
 
-For Fedora 21 or later:
+For Fedora 22 or later:
 
-    sudo yum groupinstall "Development Tools"
-    sudo yum install m4 openssl-devel db4-devel libdb-cxx-devel boost-devel protobuf-devel git
+    sudo dnf install @c-development @development-tools \
+                     boost-devel libdb-cxx-devel 'pkgconfig(libssl)'
 
 ## Build the Gcoin
 
     cd ~
     git clone https://github.com/OpenNetworking/gcoin-community.git
     cd ~/gcoin-community
-    ./autogen.sh --without-gui --without-miniupnpc
-    ./configure
+    ./autogen.sh --without-miniupnpc CXX='c++ -std=c++03'
     make 
-Since Gcoin is still in test. There would be more convenient to turn off the GUI/minupnpc. We'll fix it in the future. 
+Since Gcoin is still under testing, it would be more convenient to turn off GUI and miniupnpc. We'll fix them in the future. 
 
 ## Running 
 
-Place a configure file in `~/.gcoin/gcoin.conf` with the following contents (you don't need to modify anything)
+Place a configuration file in `~/.gcoin/gcoin.conf` with the following contents (You don't need to modify anything)
     
     addnode=140.112.29.201:12321
     addnode=54.254.159.145
     rpcuser=username
     rpcpassword=password
 
-Now, run the demand!
+Now, run the daemon!
 
-    ./src/gcoind -daemon
+    ./src/gcoind &
 
-It would automatically synchronize the Gcoin test net blockchain.
-You should be able to use the RPC after runs the daemon. Here's a quick way to test: 
+It would automatically synchronize the Gcoin testnet blockchain.
+You should be able to use the RPC after running the daemon. Here's a quick way to test: 
 
     ./src/gcoin-cli getinfo 
 
