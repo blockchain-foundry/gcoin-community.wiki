@@ -2,7 +2,7 @@
 <hr>
 
 Remove `addnode=140.112.29.201:12321` in `~/.gcoin/gcoin.conf` .
-Then move to `~/.gcoin/gcoin` directory and remove `block` directory and all `dat` file except `wallet.dat`.
+Then move to `~/.gcoin/gcoin` directory and remove `block` and `chainstate` directory, and all `dat` file except `wallet.dat`.
 Finally, execute gcoin daemon again.
 `./gcoind -daemon -zapwallettxes=2`
 
