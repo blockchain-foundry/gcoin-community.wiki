@@ -66,7 +66,7 @@ There is a fixed key in each wallet,
 It would return the fixed key, which is using for authentication. 
 
 ## Getting the test license
-To get the license or become an Alliance, please contact `flew80530@gmail.com`,`gcoincommunity@gmail.com`.
+To get the license or become an Alliance, please contact `gcoins@googlegroups.com`,`flew80530@gmail.com`,`gcoincommunity@gmail.com`.
 
 Post questions and get advice from other people using Gcoin.
 https://groups.google.com/forum/#!forum/gcoins
