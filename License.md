@@ -1,5 +1,5 @@
 
-To get the license in the test blockchain, please contact `flew80530@gmail.com`,`gcoincommunity@gmail.com`.
+To get the license in the test blockchain, please contact `gcoins@googlegroups.com`,`flew80530@gmail.com`,`gcoincommunity@gmail.com`.
 ## Sending license 
 This function is only for Alliance, you can see the detail from [getting a license](https://github.com/OpenNetworking/gcoin-community/wiki/Running-a-private-blockchain#getting-a-license).
 
