@@ -15,7 +15,15 @@ After you start a private chain, use `./gcoin-cli setgenerate true` so the minin
 In order to issue your own token, one must first get a license.  Only alliance can issue a license, so if you are joining other Gcoin networks, you should ask alliances for help. Or if you are running your own chain, then for sure you are an alliance.
 Once you are an alliance, here are the steps to issue a license.
 First, `mint 1 0`. (color 0 is saved for administrative use among alliance)
-Second, create a license info via [License Encoder](https://willliw.github.io/gcoin-encoder/) , it will encode the license info into a hexmial value, assuming to be *hexValue*.
+Second, create a license information via RPC `encodelicenseinfo`, which encodes the license information into a heximal value. The command should looks like
+```
+encodelicenseinfo '{"version":1,"name":"Gcoin","description":"testing","i
+ssuer":"Gcoin","divisibility":true,"fee_type":"fixed","fee_rate":0.0,"upp
+er_limit":0,"fee_collector":"1AjJ6zXAH2jw1azy4Zd7r3fdANLiZjsh83","mint_sc
+hedule":"free","member_control":false,"metadata_link":"http://g-coin.org"
+,"metadata_hash":"9df8088af07cb269bb9a33478c1a281199c6cd5ab317ff82929201e
+d1501f0c1"}'
+```
 Finally, send the license to receiver. `sendlicensetoaddress one's_address colorID_of_license hexValue`. It will look something like
 ```
 sendlicensetoaddress 16tKEmMzBejBKeEixC4zWCdXnzoWxWVZnG 3333 721101000477
@@ -26,7 +34,7 @@ sendlicensetoaddress 16tKEmMzBejBKeEixC4zWCdXnzoWxWVZnG 3333 721101000477
 ```
 
 Note that colorID_of_license is alliance's choice, it is irrelevant of the license_info.
-You can view a license by `getlicenselist colorID_of_license` or `getlicenselist` to see all license you own.
+You can view a license by `getlicenseinfo colorID_of_license` or `getlicenselist` to see all license you own.
 
 ## Alliance  
 <hr>
