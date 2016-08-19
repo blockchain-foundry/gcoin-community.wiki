@@ -41,20 +41,6 @@ getgenerate
 
 setgenerate generate ( genproclimit )
 
-這一條是挖礦指令setgenerate <generate> [genproclimit]
-
-解說一下，目前挖礦只有CPU版本，設置時全速指令為setgenerate true
-
-使用一個thread(CPU執行緒，我的是Intel i7 3770有八個執行緒)
-
-setgenerate true 1
-
-使用兩個
-
-setgenerate true 2
-
-摘錄於 http://home.gamer.com.tw/creationDetail.php?sn=2251341
-
 == Mining ==
 getblocktemplate ( "jsonrequestobject" )
 
