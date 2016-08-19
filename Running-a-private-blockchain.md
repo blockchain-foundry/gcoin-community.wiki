@@ -1,16 +1,18 @@
 ## Running a private blockchain  
 <hr>
 
-Remove `addnode=140.112.29.201:12321` in `~/.gcoin/gcoin.conf` .
-Then move to `~/.gcoin/gcoin` directory and remove `block` and `chainstate` directory, and all `dat` file except `wallet.dat`.
+Remove all the `addnode` in `~/.gcoin/gcoin.conf` .
+Then move to `~/.gcoin/main` directory and remove `block` and `chainstate` directory, and all `dat` file except `wallet.dat`. This step guarantees Gcoin can be started under a clean state.
 Finally, execute gcoin daemon again.
 `./gcoind -daemon -zapwallettxes=2`
+If you haven't run daemon before, just simply execute
+`./gcoind -daemon`
 
-After you start a private chain, use `./gcoin-cli setgenerate true` so mining can begin. And `mint 1 0` to mine the first block.
+After you start a private chain, use `./gcoin-cli setgenerate true` so the mining procedure can begin. Since that Gcoin only mines when there is transaction broadcasted, you need to create transaction to actually mine the first block, ex. `mint 1 0`
 ## Getting a License  
 <hr>
 
-In order to issue your own token, one must first get a license.  Only alliance can issue a license, so if you are joining other Gcoin networks, you should ask alliances for help. Or if you are running a testnet, then for sure you are an alliance.
+In order to issue your own token, one must first get a license.  Only alliance can issue a license, so if you are joining other Gcoin networks, you should ask alliances for help. Or if you are running your own chain, then for sure you are an alliance.
 Once you are an alliance, here are the steps to issue a license.
 First, `mint 1 0`. (color 0 is saved for administrative use among alliance)
 Second, create a license info via [License Encoder](https://willliw.github.io/gcoin-encoder/) , it will encode the license info into a hexmial value, assuming to be *hexValue*.
@@ -24,7 +26,7 @@ sendlicensetoaddress 16tKEmMzBejBKeEixC4zWCdXnzoWxWVZnG 3333 721101000477
 ```
 
 Note that colorID_of_license is alliance's choice, it is irrelevant of the license_info.
-You can view a license by `getlicenseinfo colorID_of_license` or `getlicenselist` to see all license you own.
+You can view a license by `getlicenselist colorID_of_license` or `getlicenselist` to see all license you own.
 
 ## Alliance  
 <hr>
@@ -36,4 +38,4 @@ There's two job of an alliance:
 
 The node who mine the first block will be the first member of alliance, then existing alliances can vote to elect new alliances.
 `getmemberlist` to view alliances in the network
-`sendvoteto` to vote a new alliance. Remember to first mint a color 0 coin as a token to vote, It will take more than 67% of the alliances' approval to elect a new alliance. Note that the address you send to must be a fixed address.
+`sendvotetoaddress` to vote a new alliance. Remember to first mint a color 0 coin as a token to vote, It will take more than 67% of the alliances' approval to elect a new alliance. Note that the address you send to must be a fixed address.
