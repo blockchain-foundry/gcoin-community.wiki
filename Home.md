@@ -37,6 +37,15 @@ Place a configuration file in `~/.gcoin/gcoin.conf` with the following contents 
     rpcuser=username
     rpcpassword=password
 
+For version after v1.2, please use configure below
+
+    rpcuser=username
+    rpcpassword=password
+    alliance=512102e00c5d4cd66ec85170747d0f7e457c4fe04eb1fafffcf8feb0862be7f14c99e751ae
+    miner=1QAshXFAMvBLdbg5HLstsHBULn4WmNmjD
+
+While 512102e00c5d4cd66ec85170747d0f7e457c4fe04eb1fafffcf8feb0862be7f14c99e751ae is multisig redeem script of 02e00c5d4cd66ec85170747d0f7e457c4fe04eb1fafffcf8feb0862be7f14c99e7 which will be initial alliance member. And 1QAshXFAMvBLdbg5HLstsHBULn4WmNmjD will be the address of initial miner.
+
 Now, run the daemon!
 
     ./src/gcoind &
@@ -45,6 +54,14 @@ It would automatically synchronize the Gcoin testnet blockchain.
 You should be able to use the RPC after running the daemon. Here's a quick way to test: 
 
     ./src/gcoin-cli getinfo 
+
+Gcoin 1.2 don't support test now. So, you must build your own Gcoin network if you want to test Gcoin 1.2. And you need to 
+
+    ./src/gcoin-cli importprivkey L5PdvoMVDMqwjBG98qCRTDTdEvWygsv7TaszrukLdSuGRwGFHf7T
+    ./src/gcoin-cli importprivkey Kzn7qFKFTW21msyYTbcgY2PkhLgQqY4M8BEHhq522nRKLRL4gcCE
+    ./src/gcoin-cli assignfixedaddress 1QAshXFAMvBLdbg5HLstsHBULn4WmNmjD
+
+Those command is used to import private key you set in gcoin.conf, and set the address in gcoin.conf as default address to start mining.
 
 ## Get your own addresses.
 First refill the keypool.  
