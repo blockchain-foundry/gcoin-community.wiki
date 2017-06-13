@@ -8,13 +8,13 @@ Finally, execute gcoin daemon again.
 If you haven't run daemon before, just simply execute
 `./gcoind -daemon`
 
-After you start a private chain, use `./gcoin-cli setgenerate true` so the mining procedure can begin. Since that Gcoin only mines when there is transaction broadcasted, you need to create transaction to actually mine the first block, ex. `mint 1 0`
+After you start a private chain, use `./gcoin-cli setgenerate true` so the mining procedure can begin. Since that Gcoin only mines when there is transaction broadcasted, you need to create transaction to actually mine the first block, ex. `mintforlicense`
 ## Getting a License  
 <hr>
 
 In order to issue your own token, one must first get a license.  Only alliance can issue a license, so if you are joining other Gcoin networks, you should ask alliances for help. Or if you are running your own chain, then for sure you are an alliance.
 Once you are an alliance, here are the steps to issue a license.
-First, `mint 1 0`. (color 0 is saved for administrative use among alliance)
+First, `mintforlicense`. (color 0 is saved for administrative use among alliance)
 Second, create a license information via RPC `encodelicenseinfo`, which encodes the license information into a heximal value. The command should looks like
 ```
 encodelicenseinfo '{"version":1,"name":"Gcoin","description":"testing","i
