@@ -8,11 +8,11 @@ Finally, execute gcoin daemon again.
 If you haven't run daemon before, just simply execute
 `./gcoind -daemon`
 
-###For Gcoin 1.1
+### For Gcoin 1.1
 After you start a private chain, use `./gcoin-cli setgenerate true 1` so the mining procedure can begin. Since that Gcoin only mines when there is transaction broadcasted, you need to create transaction to actually mine the first block, ex. `mint 1 0`
 
 
-###For Gcoin 1.2
+### For Gcoin 1.2
 After you start a private chain, you should import all key you set in `gcoin.conf` to initialize the chain.(Please reference [https://github.com/OpenNetworking/gcoin-community/wiki](https://github.com/OpenNetworking/gcoin-community/wiki) to set gcoin.conf and initialize chain).
 
 ## Getting a License  
