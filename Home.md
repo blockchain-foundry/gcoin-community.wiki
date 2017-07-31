@@ -33,7 +33,6 @@ We provide a testing chain that you may connect to give a try. However, this is 
 
 Place a configuration file in `~/.gcoin/gcoin.conf` with the following contents (You don't need to modify anything)
     
-    addnode=54.254.159.145:55888
     rpcuser=username
     rpcpassword=password
 
