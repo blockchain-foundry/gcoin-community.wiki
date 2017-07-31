@@ -13,7 +13,7 @@ After you start a private chain, use `./gcoin-cli setgenerate true 1` so the min
 
 
 ### For Gcoin 1.2
-After you start a private chain, you should import all key you set in `gcoin.conf` to initialize the chain.(Please reference [https://github.com/OpenNetworking/gcoin-community/wiki](https://github.com/OpenNetworking/gcoin-community/wiki) to set gcoin.conf and initialize chain. You can replace alliance and miner in gcoin.conf to your own pubkey(redeem script) and address).
+After you start a private chain, you should import all key you set in `gcoin.conf` to initialize the chain.(Please reference [https://github.com/OpenNetworking/gcoin-community/wiki](https://github.com/OpenNetworking/gcoin-community/wiki) to set gcoin.conf and initialize chain. You can replace alliance and miner in gcoin.conf to your own pubkey(must transfer to redeem script) and address).
 
 ## Getting a License  
 <hr>
