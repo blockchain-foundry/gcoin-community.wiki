@@ -1,10 +1,3 @@
-
-To get the license in the test blockchain, please contact `gcoins@googlegroups.com`,`gcoincommunity@gmail.com`.
-## Sending license 
-This function is only for Alliance, you can see the detail from [getting a license](https://github.com/OpenNetworking/gcoin-community/wiki/Running-a-private-blockchain#getting-a-license).
-
- 
-
 ## Mint your own token  
 Once you get the license from any Alliance member, you can mint your own token. 
    
