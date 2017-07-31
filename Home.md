@@ -29,7 +29,7 @@ Since Gcoin is still under testing, it would be more convenient to turn off GUI 
 
 ## Running 
 
-We provide a testing chain that you may connect to give a try. However, this is only for testing. The following section [Running a private blockchain](https://github.com/OpenNetworking/gcoin-community/wiki/Running-a-private-blockchain) gives another solution of running a private chain.
+~~We provide a testing chain that you may connect to give a try. However, this is only for testing.~~ The following section [Running a private blockchain](https://github.com/OpenNetworking/gcoin-community/wiki/Running-a-private-blockchain) gives another solution of running a private chain.
 
 Place a configuration file in `~/.gcoin/gcoin.conf` with the following contents (You don't need to modify anything)
     
@@ -80,9 +80,6 @@ There is a fixed key in each wallet,
     ./src/gcoin-cli getfixedaddress 
 
 It would return the fixed key, which is using for authentication. 
-
-## Getting the test license
-To get the license, please contact `gcoins@googlegroups.com`,`gcoincommunity@gmail.com`.
 
 Post questions and get advice from other people using Gcoin.
 https://groups.google.com/forum/#!forum/gcoins
