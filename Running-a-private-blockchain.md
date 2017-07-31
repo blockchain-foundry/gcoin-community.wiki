@@ -46,4 +46,4 @@ There's two job of an alliance:
 
 The node who mine the first block will be the first member of alliance, then existing alliances can vote to elect new alliances.
 `getmemberlist` to view alliances in the network
-`sendvotetoaddress` to vote a new alliance. Remember to first mint a color 0 coin as a token to vote, It will take more than 67% of the alliances' approval to elect a new alliance. Note that the address you send to must be a fixed address.
+`addalliance` to vote a new alliance. This vote process is implement by multi-sig mechanism. So, you should use `signrawtransaction` to complete all needed signature of this transaction by each alliance and use `sendrawtransaction` to broadcast completed transaction to finish this round of vote. It will take more than 67% of the alliances' approval to elect a new alliance default. Note that the pubkey you send to must be a valid pubkey.
