@@ -8,10 +8,13 @@ Finally, execute gcoin daemon again.
 If you haven't run daemon before, just simply execute
 `./gcoind -daemon`
 
-`Gcoin 1.1`
-After you start a private chain, use `./gcoin-cli setgenerate true` so the mining procedure can begin. Since that Gcoin only mines when there is transaction broadcasted, you need to create transaction to actually mine the first block, ex. `mint 1 0`
+`For Gcoin 1.1`
 
-`Gcoin 1.2`
+After you start a private chain, use `./gcoin-cli setgenerate true 1` so the mining procedure can begin. Since that Gcoin only mines when there is transaction broadcasted, you need to create transaction to actually mine the first block, ex. `mint 1 0`
+
+
+`For Gcoin 1.2`
+
 After you start a private chain, you should import all key you set in `gcoin.conf` to initialize the chain.(Please reference [https://github.com/OpenNetworking/gcoin-community/wiki](https://github.com/OpenNetworking/gcoin-community/wiki) to set gcoin.conf and initialize chain).
 
 ## Getting a License  
@@ -19,7 +22,7 @@ After you start a private chain, you should import all key you set in `gcoin.con
 
 In order to issue your own token, one must first get a license.  Only alliance can issue a license, so if you are joining other Gcoin networks, you should ask alliances for help. Or if you are running your own chain, then for sure you are an alliance.
 Once you are an alliance, here are the steps to issue a license.
-First, `mintforlicense`. (color 0 is saved for administrative use among alliance)
+First, `mint 1 0` or `mintforlicense` after Gcoin 1.2. (color 0 is saved for administrative use among alliance)
 Second, create a license information via RPC `encodelicenseinfo`, which encodes the license information into a heximal value. The command should looks like
 ```
 encodelicenseinfo '{"version":1,"name":"Gcoin","description":"testing","i
@@ -53,4 +56,12 @@ There's two job of an alliance:
 
 The node who mine the first block will be the first member of alliance, then existing alliances can vote to elect new alliances.
 `getmemberlist` to view alliances in the network
+
+`For Gcoin 1.1`
+
+`sendvotetoaddress` to vote a new alliance. It will take more than 67% of the alliances' approval to elect a new alliance default. Note that the address you send to must be a fixed address.
+
+
+`For Gcoin 1.2`
+
 `addalliance` to vote a new alliance. This vote process is implement by multi-sig mechanism. So, you should use `signrawtransaction` to complete all needed signature of this transaction by each alliance and use `sendrawtransaction` to broadcast completed transaction to finish this round of vote. It will take more than 67% of the alliances' approval to elect a new alliance default. Note that the pubkey you send to must be a valid pubkey.
