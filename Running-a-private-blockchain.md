@@ -47,17 +47,24 @@ Note that issuing license is protected by multi-sig mechanism after **Gcoin 1.2*
 ## Alliance  
 <hr>
 
-There's two job of an alliance:
+There are two jobs of an alliance:
 
  1. Issue licenses
- 2. Mining and maintaining the blockchain
+ 2. Mining (Not available after 1.2)
 
-The node who mine the first block will be the first member of alliance, then existing alliances can vote to elect new alliances.
 `getmemberlist` to view alliances in the network
 
 ### For Gcoin 1.1
-`sendvotetoaddress` to vote a new alliance. It will take more than 67% of the alliances' approval to elect a new alliance as default. Note that the address you send to must be a fixed address.
+The node who mines the first block will be the first member of alliance. Member of the alliance can vote to elect new member to join in the alliance. 
+`sendvotetoaddress` to vote a new alliance. It will take more than 67% of the members' approval to elect a new member as default. Note that the address you send to must be a fixed address.
 
 
 ### For Gcoin 1.2
-`addalliance` to vote a new alliance. This vote process is implement by multi-sig mechanism. So, you should use `signrawtransaction` to complete all needed signature of this transaction by each alliance and use `sendrawtransaction` to broadcast completed transaction to finish this round of vote. It will take more than 67% of the alliances' approval to elect a new alliance as default. Note that the pubkey you send to must be a valid pubkey.
+The initial alliance must be defined in the configuration file. Member of the alliance can vote to elect new member to join in the alliance.
+`addalliance` to vote a new alliance. This vote process is implemented by multi-sig mechanism. Therefore, you should use `signrawtransaction` to complete all the needed signature of this transaction by each alliance, then use `sendrawtransaction` to broadcast completed transaction to finish this round of vote. It will take more than 67% of the members' approval to elect a new alliance member as default. Note that the pubkey you send to must be a valid pubkey.
+
+## Miner (After 1.2)
+<hr>
+
+Mining function is separated from alliance member's authority after 1.2. The initial miner must be defined in the configuration file. Member of the alliance can vote to elect new miner.
+`mintforminer` to mint a voting token. `addminer` to add a new miner. This vote process is implemented by multi-sig mechanism. Therefore, you should use `signrawtransaction` to complete all the needed signature of this transaction by each alliance, then use `sendrawtransaction` to broadcast completed transaction to finish this round of vote. It will take more than 67% of the members' approval to add a new miner as default. Note that the pubkey you send to must be a valid pubkey.
