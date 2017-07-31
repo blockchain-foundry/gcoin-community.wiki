@@ -35,7 +35,8 @@ sendlicensetoaddress 16tKEmMzBejBKeEixC4zWCdXnzoWxWVZnG 3333 721101000477
 
 Note that colorID_of_license is alliance's choice, it is irrelevant of the license_info.
 You can view a license by `getlicenseinfo colorID_of_license` or `getlicenselist` to see all license you own.
-And it protect by multi-sig mechanism if it's a new license. So you should use `signrawtransaction` to complete all needed signature of this transaction by each alliance and use `sendrawtransaction` to broadcast completed transaction.
+
+Note that issuing license is protected by multi-sig mechanism after Gcoin 1.2. So you should use `signrawtransaction` to complete all needed signature of this transaction by each alliance and use `sendrawtransaction` to broadcast completed transaction.
 
 ## Alliance  
 <hr>
