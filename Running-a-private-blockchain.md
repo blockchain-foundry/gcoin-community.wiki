@@ -20,7 +20,7 @@ After you start a private chain, you should import all key you set in `gcoin.con
 
 In order to issue your own token, one must first get a license.  Only alliance can issue a license, so if you are joining other Gcoin networks, you should ask alliances for help. Or if you are running your own chain, then for sure you are an alliance.
 Once you are an alliance, here are the steps to issue a license.
-First, `mint 1 0` or `mintforlicense` after Gcoin 1.2. (color 0 is saved for administrative use among alliance)
+First, `mint 1 0` or `mintforlicense` after Gcoin 1.2. (color 0 is saved for administrative use among alliance in Gcoin 1.1)
 Second, create a license information via RPC `encodelicenseinfo`, which encodes the license information into a heximal value. The command should looks like
 ```
 encodelicenseinfo '{"version":1,"name":"Gcoin","description":"testing","i
