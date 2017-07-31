@@ -202,7 +202,11 @@ match
 
 mint "amount" color
 
-mintadmin "amount" color
+mintadmin "amount" color `(remove after Gcoin 1.2)`
+
+mintforlicense `(add after Gcoin 1.2)`
+
+mintforminer `(add after Gcoin 1.2)`
 
 move "fromaccount" "toaccount" amount ( minconf "comment" )
 
