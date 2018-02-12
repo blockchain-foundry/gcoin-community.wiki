@@ -1,10 +1,5 @@
 # Welcome to the Gcoin-community wiki!
-## Get help 
 
-
-Post questions and get advice from other people using Gcoin.
-
-https://groups.google.com/forum/#!forum/gcoins
 
 ## Installing the Dependencies 
 
@@ -81,7 +76,5 @@ There is a fixed key in each wallet,
 
 It would return the fixed key, which is using for authentication. 
 
-Post questions and get advice from other people using Gcoin.
-https://groups.google.com/forum/#!forum/gcoins
 
 More information about License, please see [License](https://github.com/OpenNetworking/gcoin-community/wiki/License).
